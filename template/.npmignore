@@ -1,0 +1,11 @@
+# Dev environment artifacts of the template's own directory - never shipped.
+bun.lock
+node_modules/
+.next/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example

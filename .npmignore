@@ -1,0 +1,16 @@
+# Never ship dev environment artifacts inside template/
+template/node_modules/
+template/.next/
+template/bun.lock
+template/package-lock.json
+template/pnpm-lock.yaml
+template/yarn.lock
+template/tsconfig.tsbuildinfo
+template/.env
+template/.env.*
+!.env.example
+
+# Test/dev files of the CLI itself
+scripts/
+*.tsbuildinfo
+*.tgz

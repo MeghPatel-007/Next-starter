@@ -1,0 +1,15 @@
+# Node
+node_modules/
+
+# Generated / local dev environment of the template
+*.tsbuildinfo
+.next/
+.vercel/
+coverage/
+*.tgz
+pack-manifest.json
+
+# Local env files
+.env
+.env.*
+!.env.example

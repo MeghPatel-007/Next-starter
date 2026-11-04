@@ -1,0 +1,46 @@
+{
+  "name": "@meghpatel-007/next-starter",
+  "version": "1.0.0",
+  "description": "A modern Next.js dashboard starter with shadcn/ui, TypeScript and Tailwind CSS, scaffolded straight into your project.",
+  "keywords": [
+    "nextjs",
+    "react",
+    "dashboard",
+    "shadcn",
+    "shadcn-ui",
+    "typescript",
+    "tailwindcss",
+    "starter-template",
+    "create-next-app"
+  ],
+  "homepage": "https://github.com/MeghPatel-007/Next-starter#readme",
+  "bugs": {
+    "url": "https://github.com/MeghPatel-007/Next-starter/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeghPatel-007/Next-starter.git"
+  },
+  "license": "MIT",
+  "author": "Megh Patel",
+  "type": "module",
+  "bin": {
+    "next-starter": "./bin/index.js"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "template/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/verify-package.js"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.8.1"
+  }
+}
