@@ -19,13 +19,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/MeghPatel-007/Next-starter.git"
+    "url": "git+https://github.com/MeghPatel-007/Next-starter.git"
   },
   "license": "MIT",
   "author": "Megh Patel",
   "type": "module",
   "bin": {
-    "next-starter": "./bin/index.js"
+    "next-starter": "bin/index.js"
   },
   "engines": {
     "node": ">=20.12.0"
