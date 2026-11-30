@@ -1,6 +1,9 @@
 # @meghpatel-007/next-starter
 
-A modern Next.js dashboard starter with shadcn/ui, TypeScript, and Tailwind CSS — scaffolded from one command.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://next-starter-one-indol.vercel.app/)
+[![npm version](https://img.shields.io/npm/v/@meghpatel-007/next-starter?style=for-the-badge&logo=npm&color=CB3837)](https://www.npmjs.com/package/@meghpatel-007/next-starter)
+
+**Live Demo:** [next-starter-one-indol.vercel.app](https://next-starter-one-indol.vercel.app/) · **npm Package:** [@meghpatel-007/next-starter](https://www.npmjs.com/package/@meghpatel-007/next-starter)
 
 ```bash
 npx @meghpatel-007/next-starter my-app
